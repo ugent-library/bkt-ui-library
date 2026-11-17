@@ -93,9 +93,9 @@ layout's.
 | `book_review` | as `journal_article` — raven gives it the same venue and position fields | `(2025) *Journal of Ecology Reviews* 12(2), pp. 301–303` |
 | `reference_entry` | `(year) container place: publisher pp. start–end` — intended shape; **raven fields missing** ⚑ | `(2023) *Encyclopedia of Plant Science* Amsterdam: Elsevier pp. 455–460` |
 | `journal_issue` | `(year) journal_title volume(issue)` — editors on the contributor line | `(2024) *European Journal of Crime, Criminal Law and Criminal Justice* 32(1)` |
-| `conference_paper` | `(year) proceedings_title conference.name, conference.location publisher volume(issue), pp. start–end` | `(2024) *Proceedings of the 12th IFToMM World Congress* IFToMM World Congress, Tokyo pp. 1–8` |
-| `conference_abstract` | `(year) [proceedings_title] conference.name, conference.location volume(issue), pp. start–end` — without a `proceedings_title`, the `journal_title` is the container: Web of Science files a meeting abstract under the journal that printed it | `(2024) IFToMM World Congress, Tokyo` · `(2025) *Gait & Posture* 121(Supplement), pp. 24–25` |
-| `conference_poster` | `(year) [proceedings_title] conference.name, conference.location` | `(2024) IFToMM World Congress, Tokyo` |
+| `conference_paper` | `(year) [journal_title or proceedings_title] conference.name, conference.location publisher volume(issue), pp. start–end`. The `journal_title` comes first when the paper has one, as in Raven | `(2024) *Proceedings of the 12th IFToMM World Congress* IFToMM World Congress, Tokyo pp. 1–8` |
+| `conference_abstract` | `(year) [journal_title or proceedings_title] conference.name, conference.location volume(issue), pp. start–end`. The `journal_title` comes first when the abstract has one, as in Raven. Web of Science files a meeting abstract under the journal that printed it, and citation styles cite it as a journal contribution. Without a journal, the `proceedings_title` is the container | `(2024) IFToMM World Congress, Tokyo` · `(2025) *Gait & Posture* 121(Supplement), pp. 24–25` |
+| `conference_poster` | `(year) [journal_title or proceedings_title] conference.name, conference.location`. The `journal_title` comes first, as in Raven | `(2024) IFToMM World Congress, Tokyo` |
 | `conference_presentation` | `(year) conference.name, conference.location` | `(2024) IFToMM World Congress, Tokyo` |
 | `preprint` | `(year) publisher Preprint` — `publisher` holds the preprint server (bioRxiv, arXiv, SSRN) | `(2026) *bioRxiv* Preprint` |
 | `working_paper` | `(year) place_of_publication: publisher (series_title)` | `(2025) Ghent: Ghent University Faculty of Economics` |
@@ -173,7 +173,7 @@ year · container · publisher · volume · (issue) · start–end
 - **year** — the year part of `date`. Where a work has none, the scan says so.
 - **container** — per type: `journal_abbreviations[0]` falling back to
   `journal_title` (journal_article, book_review, journal_issue); `book_title`
-  (book_part); `proceedings_title` (conference types); `magazine_title` /
+  (book_part); `journal_title`, else `proceedings_title` (conference types, as in Raven); `magazine_title` /
   `newspaper_title` / `venue` for the public-engagement types. Abbreviation-first is
   the scan's signature.
 - **publisher, volume, (issue), pages** — where the type has them.
