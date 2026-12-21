@@ -591,7 +591,7 @@ module.exports.renderBodyTemplate = renderBodyTemplate;
 // ─── Dev server ───────────────────────────────────────────────────────────────
 // require.main: check-states.js
 if (IS_DEV && require.main === module) {
-  http.createServer(handler).listen(PORT, () => {
+  http.createServer(handler).listen(PORT, '127.0.0.1', () => {
     console.log('\n  ◎ Booktower UI Library');
     console.log('  ──────────────────────────────────────');
     console.log(`  http://localhost:${PORT}`);
@@ -623,7 +623,7 @@ if (IS_DEV && require.main === module) {
     socket.on('error', () => { try { socket.destroy(); } catch {} clients.delete(socket); });
   });
 
-  wsServer.listen(WS_PORT);
+  wsServer.listen(WS_PORT, '127.0.0.1');
 
   const broadcast = () => {
     const payload = Buffer.from('reload');

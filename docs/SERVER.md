@@ -28,7 +28,8 @@ npm start  # Start server only
 npm run dev  # Build + start server + watch CSS
 ```
 
-Server runs on `http://localhost:3111`.
+Server runs on `http://localhost:3111`. HTTP and WebSocket listen on `127.0.0.1`
+only; other devices use the Vercel deployment.
 
 ### Choosing a different port
 
