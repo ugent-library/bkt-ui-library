@@ -89,9 +89,10 @@ Colour a badge with `text-bg-*`.
 
 ## Plain Bootstrap — no `bt-*` class exists, do not invent one
 
+[`.nav-underline`](../patterns/toolbar.html#research-scope) changes URLs. [`.nav-tabs`](../patterns/tabs.html) switches panels.
+
 ```
 Modal        modal, modal-dialog, modal-content, modal-header/-body/-footer
-Tabs         nav nav-tabs + tab-content/tab-pane
 Breadcrumb   nav > ol.breadcrumb > li.breadcrumb-item
 Pagination   ul.pagination pagination-sm
 Facets       fieldset, legend, form-check*, collapse

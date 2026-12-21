@@ -657,6 +657,7 @@ modal-dialog-scrollable
 nav
 nav-link
 nav-tabs
+nav-underline
 navbar-nav
 offcanvas-xl
 pagination

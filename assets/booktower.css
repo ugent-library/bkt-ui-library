@@ -1,5 +1,5 @@
 @charset "UTF-8";
-/*! Booktower 1fe8cc3/2026-10-20 */
+/*! Booktower 8ec7083/2026-12-21 */
 /* No web fonts — system font stack only. Monospace uses the OS default stack. */
 /* ═══════════════════════════════════════════════════════════════════════════════
    FOUNDATION TOKENS
@@ -396,12 +396,21 @@ body,
   --bs-nav-link-hover-color: var(--bt-blue-700);
 }
 
-.nav-tabs {
-  --bs-nav-tabs-link-active-bg: transparent;
+.nav-underline {
+  --bs-nav-link-color: var(--bt-gray-1000);
+  --bs-nav-link-hover-color: var(--bs-nav-link-color);
+  --bs-nav-underline-gap: var(--bt-sp-4);
+  --bs-nav-underline-link-active-color: var(--bs-nav-link-color);
+  row-gap: 0;
 }
 
-.nav-tabs .nav-link.active {
-  border-bottom-color: var(--s-bg);
+.nav-underline .nav-link.active {
+  background-color: transparent;
+  font-weight: 600;
+}
+
+.u-layout--public .nav-tabs {
+  --bs-body-bg: var(--bs-dropdown-bg, var(--bs-modal-bg, var(--s-bg)));
 }
 
 .breadcrumb a {

@@ -1,0 +1,49 @@
+<!-- @title: Tabs — Booktower Design System -->
+<!-- @surface: public -->
+
+<div class="ds-page">
+  <header class="ds-page-header" data-surface="public">
+    <p class="ds-eyebrow">Patterns</p>
+    <h1 class="display-1">Tabs</h1>
+    <p class="lead">Use tabs to switch between related panels on the same page.</p>
+    <p>When each view has its own URL, use <a href="/patterns/toolbar.html#research-scope">underlined navigation links</a>.</p>
+  </header>
+
+  <section class="ds-section">
+    <h2 class="h4 mb-3">Citation style</h2>
+    <div class="ds-demo">
+      <h3 class="ds-demo-label">Fictional publication</h3>
+      <div class="ds-demo-body">
+        <ul class="nav nav-tabs mb-3" role="tablist" aria-label="Citation style">
+          <li class="nav-item" role="presentation">
+            <button type="button" class="nav-link active" id="tab-apa" role="tab"
+              data-bs-toggle="tab" data-bs-target="#panel-apa"
+              aria-controls="panel-apa" aria-selected="true">APA</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button type="button" class="nav-link" id="tab-mla" role="tab"
+              data-bs-toggle="tab" data-bs-target="#panel-mla"
+              aria-controls="panel-mla" aria-selected="false">MLA</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button type="button" class="nav-link" id="tab-chicago" role="tab"
+              data-bs-toggle="tab" data-bs-target="#panel-chicago"
+              aria-controls="panel-chicago" aria-selected="false">Chicago</button>
+          </li>
+        </ul>
+        <div class="tab-content">
+          <div class="tab-pane active" id="panel-apa" role="tabpanel" aria-labelledby="tab-apa" tabindex="0">
+            <div class="csl-entry">Aerts, W. (2025). <i>Mapping the city archives</i>. Booktower Press.</div>
+          </div>
+          <div class="tab-pane" id="panel-mla" role="tabpanel" aria-labelledby="tab-mla" tabindex="0">
+            <div class="csl-entry">Aerts, Willem. <i>Mapping the City Archives</i>. Booktower Press, 2025.</div>
+          </div>
+          <div class="tab-pane" id="panel-chicago" role="tabpanel" aria-labelledby="tab-chicago" tabindex="0">
+            <div class="csl-entry">Aerts, Willem. 2025. <i>Mapping the City Archives</i>. Booktower Press.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="ds-demo-notes">Press <kbd>Tab</kbd> to focus the selected tab. Use the left and right arrow keys to switch styles. Press <kbd>Tab</kbd> again to focus the citation.</p>
+  </section>
+</div>
