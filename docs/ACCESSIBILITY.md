@@ -227,7 +227,7 @@ Any `<form>` that *is* present must satisfy this rule (`npm run check:a11y` enfo
 
 ```html
 <!-- ✓ Correct — empty on load, populated by HTMX -->
-<span aria-live="polite" id="result-count">4,831 records</span>
+<span aria-live="polite" id="result-count">4&#8239;831 records</span>
 <div class="visually-hidden" id="page-status" role="status"></div>
 ```
 

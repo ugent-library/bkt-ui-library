@@ -5,6 +5,32 @@ What changed in v2, newest first. The old→new class map moved to
 
 ---
 
+## Numbers group digits with a narrow no-break space (v2.54, 2026-12-21)
+
+No CSS change — re-adapt every printed count. Separate each group of three digits with `&#8239;`,
+which does not wrap: "4&#8239;831 research outputs". The rule is in `docs/DOMAIN-VOCABULARY.md` →
+Numbers in the UI.
+
+## Hidden text no longer scrolls the page (v2.53, 2026-12-21)
+
+CSS changed — re-copy the compiled assets. `u-main__content-body` is now `position: relative`, so
+`visually-hidden` text inside a scrolling result list stays within it instead of adding a second
+scrollbar.
+
+## Scope links use underlined navigation (v2.52, 2026-12-21)
+
+CSS changed — re-copy the compiled assets, and re-adapt scope pickers. Links that switch a list
+between scopes, each with its own URL, use `nav nav-underline`. The current scope is
+`nav-link active` with `aria-current="page"`. Canonical example: `patterns/toolbar.html#research-scope`.
+Tabs that switch panels on one page keep `nav-tabs`; see `patterns/tabs.html`.
+
+## The page has one status region (v2.51, 2026-11-23)
+
+No CSS change — re-adapt the public pages. Rename `#list-status` to `#page-status` and point every
+`hx-swap-oob` at it. Every public page renders one empty
+`<div class="visually-hidden" id="page-status" role="status"></div>` outside anything HTMX swaps.
+The rule is in `docs/ACCESSIBILITY.md` D1 and D2.
+
 ## Ticking a list no longer replaces its checkbox (v2.50, 2026-10-20)
 
 No CSS change — re-adapt the add-to-list checklist. Each checkbox gets `name="member" value="true"`,
