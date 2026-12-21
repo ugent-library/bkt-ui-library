@@ -323,11 +323,9 @@ In the UI: surfaces as a change history view on a Work detail page (who changed 
 
 ### Numbers in the UI
 
-- **Both surfaces** — European notation: a thin space groups every three digits, and a comma marks
-  the decimal. "312&thinsp;000 results", "3&thinsp;300,3".
-- Write the thin space as `&thinsp;`, which is what the kit uses today. It is a breaking space, so a
-  long number can wrap between its groups. Holding the number together needs `&#8239;`, the narrow
-  no-break space, instead. Which one we want is an open question.
+- **Both surfaces** — European notation: a narrow no-break space groups every three digits, and a
+  comma marks the decimal. "312&#8239;000 results", "3&#8239;300,3".
+- Write the space as `&#8239;`, so a number never wraps between its groups.
 
 ### Names in the UI
 
